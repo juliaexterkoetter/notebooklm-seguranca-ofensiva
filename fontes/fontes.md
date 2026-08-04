@@ -1,6 +1,8 @@
-# Fontes de Estudo
+# Fontes de estudo
 
-Esta seção reúne as principais fontes utilizadas na construção deste NotebookLM. Cada material foi selecionado por contribuir para um aspecto específico da minha formação em Segurança da Informação, desde a compreensão da carreira até temas avançados de Segurança Ofensiva e segurança de aplicações com Inteligência Artificial.
+Esta seção documenta as quatro fontes utilizadas na etapa inicial da pesquisa. Cada material foi selecionado por contribuir para um aspecto específico da minha formação em Segurança da Informação, desde a compreensão da carreira até temas avançados de Segurança Ofensiva e segurança de aplicações com Inteligência Artificial.
+
+Posteriormente, durante a Etapa 2, a biblioteca foi expandida com 26 novas fontes oficiais e reconhecidas pela comunidade. Essa evolução está registrada no documento de [engenharia de prompts](../prompts/engenharia-prompts.md#implementação-1--expansão-inicial-da-biblioteca).
 
 ---
 
@@ -20,7 +22,7 @@ Esta fonte foi escolhida para fornecer uma visão ampla da área antes de inicia
 
 ---
 
-## 2. O que estudar para iniciar em Cibersegurança em 2025 - HackerSec Academy
+## 2. O que estudar para iniciar em Cibersegurança em 2025 — HackerSec Academy
 
 **Autor:** HackerSec
 
@@ -52,7 +54,7 @@ Esta fonte foi escolhida para compreender quais certificações possuem maior re
 
 ---
 
-## 4. Os 5 Principais Problemas de Segurança em Aplicativos Criados com IA
+## 4. Os 5 principais problemas de segurança em aplicativos criados com IA
 
 **Autor:** Guardsi Cybersecurity
 
